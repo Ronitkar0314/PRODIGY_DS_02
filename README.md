@@ -86,7 +86,7 @@ PRODIGY_DS_02/
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/PRODIGY_DS_02.git
+   git clone https://github.com/Ronitkar0314/PRODIGY_DS_02.git
 
 ## bash
 pip install -r requirements.txt
